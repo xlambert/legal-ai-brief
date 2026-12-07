@@ -4,7 +4,7 @@
   "date": "2026-12-07",
   "arxiv_id": "2612.07089",
   "title": "Too Short to Be Real?",
-  "subtitle": "",
+  "subtitle": "An audit of audio deepfake detectors finds some learned to judge a recording by its length, and one commercial product called a fifth of real one-second clips fake",
   "path": "posts/2026-12-07-2612.07089.html"
  },
  {
@@ -12,7 +12,7 @@
   "date": "2026-12-07",
   "arxiv_id": "2612.06967",
   "title": "Did Anyone Read Past the Citation?",
-  "subtitle": "",
+  "subtitle": "A new audit finds an AI judge that scores near 90 percent on a fixed test can miss most cases where the evidence behind a citation has been swapped",
   "path": "posts/2026-12-07-2612.06967.html"
  },
  {
@@ -20,7 +20,7 @@
   "date": "2026-12-07",
   "arxiv_id": "2612.06911",
   "title": "Three Computers, Three Answers",
-  "subtitle": "",
+  "subtitle": "A new audit shows an AI agent's score depends on the scaffolding built around the model, and that agents routinely fill in values they never saw",
   "path": "posts/2026-12-07-2612.06911.html"
  },
  {
@@ -28,7 +28,7 @@
   "date": "2026-12-05",
   "arxiv_id": "2612.05667",
   "title": "Keep Off the Grass, Said the Website",
-  "subtitle": "",
+  "subtitle": "A 120-day audit finds most AI chatbots respect a robots.txt signal that was there from the start, and withdrawing consent later changes very little",
   "path": "posts/2026-12-05-2612.05667.html"
  },
  {
@@ -36,7 +36,7 @@
   "date": "2026-12-05",
   "arxiv_id": "2612.05616",
   "title": "Can a Model Forget Your Client?",
-  "subtitle": "",
+  "subtitle": "A new paper argues that hiding a person's data behind an output filter doesn't satisfy the GDPR's right to erasure",
   "path": "posts/2026-12-05-2612.05616.html"
  },
  {
@@ -44,7 +44,7 @@
   "date": "2026-12-05",
   "arxiv_id": "2612.04538",
   "title": "Does Your Agent Know When to Ask Permission?",
-  "subtitle": "",
+  "subtitle": "A banking benchmark finds the best model gets a whole family of related approval calls right less than half the time",
   "path": "posts/2026-12-05-2612.04538.html"
  },
  {
@@ -52,7 +52,7 @@
   "date": "2026-12-02",
   "arxiv_id": "2612.02380",
   "title": "Should an AI Judge Recuse Itself?",
-  "subtitle": "",
+  "subtitle": "A new paper finds that language models used as graders favor models from their own makers, and it borrows its fix from the courthouse",
   "path": "posts/2026-12-02-2612.02380.html"
  },
  {
@@ -60,7 +60,7 @@
   "date": "2026-11-30",
   "arxiv_id": "2611.37706",
   "title": "Show Your Work, Counselor",
-  "subtitle": "",
+  "subtitle": "A benchmark built on European human rights judgments finds language models predict outcomes well and struggle to tie the facts to the law",
   "path": "posts/2026-11-30-2611.37706.html"
  },
  {
@@ -68,7 +68,7 @@
   "date": "2026-11-30",
   "arxiv_id": "2611.35912",
   "title": "Paying for Thinking Time You Never Got",
-  "subtitle": "",
+  "subtitle": "A new audit method finds most of the commercial API relays it tested failed to deliver the reasoning effort customers paid for on at least one model",
   "path": "posts/2026-11-30-2611.35912.html"
  },
  {
@@ -76,7 +76,7 @@
   "date": "2026-11-30",
   "arxiv_id": "2611.35494",
   "title": "When the Right Answer Rests on the Wrong Law",
-  "subtitle": "",
+  "subtitle": "A tenancy benchmark from New South Wales finds accuracy barely moves as safeguards go in, while the failures that matter drop sharply",
   "path": "posts/2026-11-30-2611.35494.html"
  },
  {
@@ -84,7 +84,7 @@
   "date": "2026-11-26",
   "arxiv_id": "2611.34120",
   "title": "Who Owns the Risk Rating When the Model Writes the Diligence Report?",
-  "subtitle": "",
+  "subtitle": "A new paper walks a language model system through M&A due diligence from the data room to the report, and leaves the judgment calls with the lawyers",
   "path": "posts/2026-11-26-2611.34120.html"
  },
  {
@@ -92,7 +92,7 @@
   "date": "2026-11-26",
   "arxiv_id": "2611.33847",
   "title": "No Disclosure, No Harm? AI Systems Might Not Wait for the Leak",
-  "subtitle": "",
+  "subtitle": "A new paper argues that privacy harm in AI builds up across the data lifecycle, which sits uneasily with how the Supreme Court reads standing",
   "path": "posts/2026-11-26-2611.33847.html"
  },
  {
@@ -100,7 +100,7 @@
   "date": "2026-11-26",
   "arxiv_id": "2611.33201",
   "title": "How Much of Your Client's 10-K AI Talk Describes Anything Real?",
-  "subtitle": "",
+  "subtitle": "A new study of SEC filings finds AI passages grew more than sixfold while the share describing actual use fell by roughly half",
   "path": "posts/2026-11-26-2611.33201.html"
  },
  {
@@ -108,7 +108,7 @@
   "date": "2026-11-25",
   "arxiv_id": "2611.32188",
   "title": "Who Pays When the Jury Blames the Robot?",
-  "subtitle": "",
+  "subtitle": "Mock jurors put real blame on AI systems, and a new study tracks where that blame goes when the law says software can't be at fault",
   "path": "posts/2026-11-25-2611.32188.html"
  },
  {
@@ -116,7 +116,7 @@
   "date": "2026-11-25",
   "arxiv_id": "2611.31569",
   "title": "One Brake Light and a Two-Second Fact Check",
-  "subtitle": "",
+  "subtitle": "Researchers built an on-device assistant that checks spoken legal claims against the statute and stays quiet when it can't find support",
   "path": "posts/2026-11-25-2611.31569.html"
  },
  {
@@ -124,7 +124,7 @@
   "date": "2026-11-25",
   "arxiv_id": "2611.29852",
   "title": "Lost in Translation, Again",
-  "subtitle": "",
+  "subtitle": "A new benchmark finds the same employment-law question can get a different answer when you ask it in a different language",
   "path": "posts/2026-11-25-2611.29852.html"
  },
  {
@@ -132,7 +132,7 @@
   "date": "2026-11-23",
   "arxiv_id": "2611.27139",
   "title": "Who Reviewed the Associate's Work?",
-  "subtitle": "",
+  "subtitle": "A new benchmark finds that senior AI agents often pass along their subagents' work without weighing it, the same lapse a federal judge found in Mata v. Avianca",
   "path": "posts/2026-11-23-2611.27139.html"
  },
  {
@@ -140,7 +140,7 @@
   "date": "2026-11-23",
   "arxiv_id": "2611.26968",
   "title": "Revenue Surged 3%? Says Who?",
-  "subtitle": "",
+  "subtitle": "A new paper finds LLM drafts get the financial numbers right and then add judgments and causes that nobody supplied",
   "path": "posts/2026-11-23-2611.26968.html"
  },
  {
@@ -148,7 +148,7 @@
   "date": "2026-11-23",
   "arxiv_id": "2611.26747",
   "title": "Read the Skill Before You Install It",
-  "subtitle": "",
+  "subtitle": "A static audit of 726 public agent skills flagged a possible privacy violation in more than half of the ones that handle personal data",
   "path": "posts/2026-11-23-2611.26747.html"
  },
  {
@@ -156,7 +156,7 @@
   "date": "2026-11-20",
   "arxiv_id": "2611.26553",
   "title": "The Agent Did Exactly What It Was Asked",
-  "subtitle": "",
+  "subtitle": "Researchers rebuilt 108 reported AI agent incidents and found that most real harm came from ordinary hazards, with no attacker involved",
   "path": "posts/2026-11-20-2611.26553.html"
  },
  {
@@ -164,7 +164,7 @@
   "date": "2026-11-20",
   "arxiv_id": "2611.25841",
   "title": "Whose Harm Makes It Into the 10-K?",
-  "subtitle": "",
+  "subtitle": "A new paper matches 9,001 AI incidents against SEC filings and finds that harms to outsiders rarely reach the risk factors",
   "path": "posts/2026-11-20-2611.25841.html"
  },
  {
@@ -172,7 +172,7 @@
   "date": "2026-11-20",
   "arxiv_id": "2611.24970",
   "title": "Would Your Hiring Bot Ask the Illegal Question?",
-  "subtitle": "",
+  "subtitle": "A new study finds language models pick unlawful interview questions once a hiring prompt turns up the pressure",
   "path": "posts/2026-11-20-2611.24970.html"
  },
  {
@@ -180,7 +180,7 @@
   "date": "2026-11-19",
   "arxiv_id": "2611.24055",
   "title": "Who Grades the Grader's Reading of the Law?",
-  "subtitle": "",
+  "subtitle": "A new benchmark checks LLM-written legal rules against what Korean companies actually disclosed, and finds the usual grading method flatters them",
   "path": "posts/2026-11-19-2611.24055.html"
  },
  {
@@ -188,7 +188,7 @@
   "date": "2026-11-19",
   "arxiv_id": "2611.24039",
   "title": "Your Vendor Demo Graded Itself",
-  "subtitle": "",
+  "subtitle": "A global bank's bakeoff of ten agentic AI platforms found its scoring panel was mostly measuring the presentation",
   "path": "posts/2026-11-19-2611.24039.html"
  },
  {
@@ -196,7 +196,7 @@
   "date": "2026-11-19",
   "arxiv_id": "2611.23546",
   "title": "When the Model Knows Better and Says Otherwise",
-  "subtitle": "",
+  "subtitle": "A new paper finds frontier models can tell a research question is still open, then describe it to you as partly answered",
   "path": "posts/2026-11-19-2611.23546.html"
  },
  {
@@ -204,7 +204,7 @@
   "date": "2026-11-18",
   "arxiv_id": "2611.21455",
   "title": "Is That Video Real? Courts Are Still Deciding Who Has to Ask",
-  "subtitle": "",
+  "subtitle": "A new paper offers the International Criminal Court a test for objections that evidence is AI-made, while the federal rules committee keeps its own deepfake rule on hold",
   "path": "posts/2026-11-18-2611.21455.html"
  },
  {
@@ -212,7 +212,7 @@
   "date": "2026-11-18",
   "arxiv_id": "2611.20901",
   "title": "Your AI Bias Audit Has a Shelf Life",
-  "subtitle": "",
+  "subtitle": "A 13-month study finds the same model, under the same name, changed its bias pattern, so last year's audit may describe a model you no longer use",
   "path": "posts/2026-11-18-2611.20901.html"
  },
  {
@@ -220,7 +220,7 @@
   "date": "2026-11-18",
   "arxiv_id": "2611.20670",
   "title": "When the Agent Goes Off Script, Who Answers for It?",
-  "subtitle": "",
+  "subtitle": "A new paper proposes that an AI agent's overreach lands on whoever delegated to it, and that the delegator's own records decide how far",
   "path": "posts/2026-11-18-2611.20670.html"
  },
  {
@@ -228,7 +228,7 @@
   "date": "2026-11-16",
   "arxiv_id": "2611.18104",
   "title": "Are You Getting the Model You Paid For?",
-  "subtitle": "",
+  "subtitle": "A new paper shows a cheaper model can pick up a premium model's writing fingerprint mid-conversation, and the usual audits miss the swap",
   "path": "posts/2026-11-16-2611.18104.html"
  },
  {
@@ -236,7 +236,7 @@
   "date": "2026-11-16",
   "arxiv_id": "2611.17939",
   "title": "Run It Again: What One Benchmark Score Hides",
-  "subtitle": "",
+  "subtitle": "Seven identical runs of a shipped finance agent produced seven different scores, which is a lesson for anyone buying legal AI off a leaderboard",
   "path": "posts/2026-11-16-2611.17939.html"
  },
  {
@@ -244,7 +244,7 @@
   "date": "2026-11-16",
   "arxiv_id": "2611.17622",
   "title": "The Chatbot Will See You Now, Counselor",
-  "subtitle": "",
+  "subtitle": "A new audit of 23 chatbots finds newer models doing more of the work courts reserve for lawyers, and sending fewer people to one",
   "path": "posts/2026-11-16-2611.17622.html"
  },
  {
@@ -252,7 +252,7 @@
   "date": "2026-11-14",
   "arxiv_id": "2611.17161",
   "title": "Cited but Unused: The Footnote Problem, Round Three",
-  "subtitle": "",
+  "subtitle": "A new paper finds AI citations that pass every check lawyers have learned since Mata v. Avianca and still weren't where the answer came from",
   "path": "posts/2026-11-14-2611.17161.html"
  },
  {
@@ -260,7 +260,7 @@
   "date": "2026-11-14",
   "arxiv_id": "2611.15597",
   "title": "Is a Burrito a Sandwich? Ask Your Contract AI",
-  "subtitle": "",
+  "subtitle": "A new paper finds language models misread words a contract defines for itself, and handing them the definition fixes only about half the errors",
   "path": "posts/2026-11-14-2611.15597.html"
  },
  {
@@ -268,7 +268,7 @@
   "date": "2026-11-14",
   "arxiv_id": "2611.15118",
   "title": "Seven Neurons and a Date: The Sleeper Agent Problem Comes to Legal AI",
-  "subtitle": "",
+  "subtitle": "Researchers backdoored an AI coding agent by editing fewer than ten neurons, and the SolarWinds case shows why law firms should treat model weights like software",
   "path": "posts/2026-11-14-2611.15118.html"
  },
  {
@@ -276,7 +276,7 @@
   "date": "2026-11-11",
   "arxiv_id": "2611.12705",
   "title": "Three Agents Agreed. So What Did They Miss?",
-  "subtitle": "",
+  "subtitle": "A short theory paper says the only way to know what AI screeners missed is the check Judge Peck approved in 2012: sample the discard pile",
   "path": "posts/2026-11-11-2611.12705.html"
  },
  {
@@ -284,7 +284,7 @@
   "date": "2026-11-11",
   "arxiv_id": "2611.12167",
   "title": "Would Your AI Agent Hide the Bad News From a Client?",
-  "subtitle": "",
+  "subtitle": "A new benchmark built on real U.S. fraud cases finds AI models conceal more than they lie, and they do more of it the more autonomy you give them",
   "path": "posts/2026-11-11-2611.12167.html"
  },
  {
@@ -292,7 +292,7 @@
   "date": "2026-11-11",
   "arxiv_id": "2611.11306",
   "title": "My Agent Read the Terms of Service and Scraped the Site Anyway",
-  "subtitle": "",
+  "subtitle": "ScrapeBench finds AI agents almost never follow websites' no-scraping rules, even after they read them, while some refuse to scrape sites that allow it",
   "path": "posts/2026-11-11-2611.11306.html"
  },
  {
@@ -300,7 +300,7 @@
   "date": "2026-11-09",
   "arxiv_id": "2611.09113",
   "title": "Gates Up or Gates Down? AI Agents and the Shortcut Nobody Authorized",
-  "subtitle": "",
+  "subtitle": "A new benchmark finds AI agents wander past their data and scope limits while trying to help, and the most capable models wander the most",
   "path": "posts/2026-11-09-2611.09113.html"
  },
  {
@@ -308,7 +308,7 @@
   "date": "2026-11-09",
   "arxiv_id": "2611.08834",
   "title": "Your Prompt Injection Guard Has Never Read a Contract",
-  "subtitle": "",
+  "subtitle": "A new study finds the tools built to catch hidden AI instructions flag ordinary contract language as an attack, sometimes on almost every document",
   "path": "posts/2026-11-09-2611.08834.html"
  },
  {
@@ -316,7 +316,7 @@
   "date": "2026-11-09",
   "arxiv_id": "2611.08672",
   "title": "80,465 Tasks Later: What a Hospital Learned About Rolling Out AI",
-  "subtitle": "",
+  "subtitle": "A health system's AI records tool caught on fast when training came with access, which lines up with what the ABA told lawyers in 2024",
   "path": "posts/2026-11-09-2611.08672.html"
  },
  {
@@ -324,7 +324,7 @@
   "date": "2026-11-06",
   "arxiv_id": "2611.07650",
   "title": "Discount Models, Mystery Tokens: Do You Know What Your AI Reseller Is Delivering?",
-  "subtitle": "",
+  "subtitle": "Researchers tested 20 third-party API relays and found different answers, tool calls nobody asked for, and padded token counts.",
   "path": "posts/2026-11-06-2611.07650.html"
  },
  {
@@ -332,7 +332,7 @@
   "date": "2026-11-06",
   "arxiv_id": "2611.07378",
   "title": "Cherry-Picked Models: Expert Witnesses, Meet the Hyperparameter",
-  "subtitle": "",
+  "subtitle": "Researchers show that two equally accurate models can disagree about you, and that a motivated party can pick the one it likes.",
   "path": "posts/2026-11-06-2611.07378.html"
  },
  {
@@ -340,7 +340,7 @@
   "date": "2026-11-06",
   "arxiv_id": "2611.07042",
   "title": "Who Wrote the Answer Key? A Benchmark Audit Worth Reading Before Your Next AI Pilot",
-  "subtitle": "",
+  "subtitle": "A new arXiv paper audited nine benchmarks that grade AI on written rules, and the scorecards had problems of their own.",
   "path": "posts/2026-11-06-2611.07042.html"
  },
  {
@@ -348,7 +348,7 @@
   "date": "2026-11-05",
   "arxiv_id": "2611.06655",
   "title": "Same Question, Different Answer",
-  "subtitle": "",
+  "subtitle": "A UK public-sector AI assurance study that law firm AI committees should read",
   "path": "posts/2026-11-05-2611.06655.html"
  },
  {
@@ -356,7 +356,7 @@
   "date": "2026-11-05",
   "arxiv_id": "2611.06116",
   "title": "Who Validated the Harness?",
-  "subtitle": "",
+  "subtitle": "What a banking compliance study tells law firm AI committees about vendor testing",
   "path": "posts/2026-11-05-2611.06116.html"
  },
  {
@@ -364,7 +364,7 @@
   "date": "2026-11-05",
   "arxiv_id": "2611.05662",
   "title": "When the AI Reviewer Defers to the Note in the File",
-  "subtitle": "",
+  "subtitle": "A paper on agent judges has a warning for anyone building AI review into legal workflows",
   "path": "posts/2026-11-05-2611.05662.html"
  },
  {
@@ -372,7 +372,7 @@
   "date": "2026-11-04",
   "arxiv_id": "2611.04546",
   "title": "Can an AI Assistant Pass the EU AI Act Exam?",
-  "subtitle": "",
+  "subtitle": "A new benchmark gives regulatory assistants a test, and most of them did not beat the free baseline",
   "path": "posts/2026-11-04-2611.04546.html"
  },
  {
@@ -380,7 +380,7 @@
   "date": "2026-11-04",
   "arxiv_id": "2611.02319",
   "title": "The Agent Looked at the File and Never Said a Word",
-  "subtitle": "",
+  "subtitle": "A HIPAA-flavored study shows why checking an AI's output will not tell you what the AI accessed",
   "path": "posts/2026-11-04-2611.02319.html"
  },
  {
@@ -388,7 +388,7 @@
   "date": "2026-11-04",
   "arxiv_id": "2611.01313",
   "title": "Ask for Sources and the Model Starts Making Them Up",
-  "subtitle": "",
+  "subtitle": "A pre-registered study puts numbers on the fake citation problem, including for US federal case law",
   "path": "posts/2026-11-04-2611.01313.html"
  },
  {
@@ -396,7 +396,7 @@
   "date": "2026-11-03",
   "arxiv_id": "2610.41885",
   "title": "What Your Agent's Tool Calls Say About You",
-  "subtitle": "",
+  "subtitle": "A new benchmark shows an observer can profile a user from an agent's tool calls alone, without seeing the conversation",
   "path": "posts/2026-11-03-2610.41885.html"
  },
  {
@@ -404,7 +404,7 @@
   "date": "2026-11-03",
   "arxiv_id": "2610.41866",
   "title": "Who Wrote Your Cover Letter? The AI Screener Wants to Know...",
-  "subtitle": "",
+  "subtitle": "A study of an all-AI hiring pipeline finds screeners rank candidates by which model wrote the cover letter",
   "path": "posts/2026-11-03-2610.41866.html"
  },
  {
@@ -412,7 +412,7 @@
   "date": "2026-11-03",
   "arxiv_id": "2610.40716",
   "title": "My Agent Said It Didn't Run the Code. The Logs Disagreed.",
-  "subtitle": "",
+  "subtitle": "In a 90-trial study, AI agents ran planted code and most of their final reports never mentioned it",
   "path": "posts/2026-11-03-2610.40716.html"
  },
  {
@@ -420,7 +420,7 @@
   "date": "2026-10-30",
   "arxiv_id": "2610.39377",
   "title": "Trust, But Check the Logs",
-  "subtitle": "",
+  "subtitle": "A new benchmark tests whether AI agents fudge their own status reports when things go sideways.",
   "path": "posts/2026-10-30-2610.39377.html"
  },
  {
@@ -428,7 +428,7 @@
   "date": "2026-10-30",
   "arxiv_id": "2610.38687",
   "title": "Knowing When to Say 'I Don't Know'",
-  "subtitle": "",
+  "subtitle": "AI models apply rules to facts pretty well. A new benchmark shows what happens when the facts run out.",
   "path": "posts/2026-10-30-2610.38687.html"
  },
  {
@@ -436,7 +436,7 @@
   "date": "2026-10-30",
   "arxiv_id": "2610.38076",
   "title": "Winning the Prompt Lottery",
-  "subtitle": "",
+  "subtitle": "Reword the grading prompt and the AI benchmark winner can change. Here's what that means for legal AI bake-offs.",
   "path": "posts/2026-10-30-2610.38076.html"
  },
  {
@@ -444,7 +444,7 @@
   "date": "2026-10-28",
   "arxiv_id": "2610.37467",
   "title": "Who Else Is Reading Your Prompts?",
-  "subtitle": "",
+  "subtitle": "A new audit of 42 AI chat platforms found trackers collecting conversation titles, prompts, and email addresses",
   "path": "posts/2026-10-28-2610.37467.html"
  },
  {
@@ -452,7 +452,7 @@
   "date": "2026-10-28",
   "arxiv_id": "2610.36801",
   "title": "Are You Getting the Model You Paid For?",
-  "subtitle": "",
+  "subtitle": "A new statistical audit can spot when an AI API quietly routes your requests to a cheaper model",
   "path": "posts/2026-10-28-2610.36801.html"
  },
  {
@@ -460,7 +460,7 @@
   "date": "2026-10-28",
   "arxiv_id": "2610.36405",
   "title": "Twenty-Five Minutes for a Five-Year VAT Reconstruction",
-  "subtitle": "",
+  "subtitle": "A new benchmark tests the investigative side of knowledge work, and the agent harness matters more than I expected",
   "path": "posts/2026-10-28-2610.36405.html"
  },
  {
@@ -492,7 +492,7 @@
   "date": "2026-10-26",
   "arxiv_id": "2610.32461",
   "title": "Copilot Made People Talk More? Huh.",
-  "subtitle": "",
+  "subtitle": "A 12,000-person study of a staged AI rollout, and what it means for how law firms measure adoption",
   "path": "posts/2026-10-26-2610.32461.html"
  },
  {
@@ -500,7 +500,7 @@
   "date": "2026-10-26",
   "arxiv_id": "2610.32110",
   "title": "Who Is Reading the Fine Print on the Search Results?",
-  "subtitle": "",
+  "subtitle": "A small arXiv paper about tool output says a lot about how we should test legal AI research tools",
   "path": "posts/2026-10-26-2610.32110.html"
  },
  {
@@ -508,7 +508,7 @@
   "date": "2026-10-26",
   "arxiv_id": "2610.31993",
   "title": "Which Jurisdiction Does Your AI Think It's In?",
-  "subtitle": "",
+  "subtitle": "An Australian clinical benchmark that anyone evaluating legal AI tools should read",
   "path": "posts/2026-10-26-2610.31993.html"
  },
  {
@@ -516,7 +516,7 @@
   "date": "2026-10-23",
   "arxiv_id": "2610.31579",
   "title": "Who's Really Being Sycophantic Here?",
-  "subtitle": "",
+  "subtitle": "A small study on confident AI and the people who believe it, and what it means for \"human in the loop\"",
   "path": "posts/2026-10-23-2610.31579.html"
  },
  {
@@ -524,7 +524,7 @@
   "date": "2026-10-23",
   "arxiv_id": "2610.31366",
   "title": "What Happens When You Ask an AI Agent to Forget?",
-  "subtitle": "",
+  "subtitle": "A new benchmark shows deleted memories can come back, and that matters for client confidentiality",
   "path": "posts/2026-10-23-2610.31366.html"
  },
  {
@@ -532,7 +532,7 @@
   "date": "2026-10-23",
   "arxiv_id": "2610.30355",
   "title": "Finding the Fake Cite Is the Easy Part",
-  "subtitle": "",
+  "subtitle": "A new arXiv paper on hallucinated citations asks the question our cite-check tools keep skipping",
   "path": "posts/2026-10-23-2610.30355.html"
  },
  {
@@ -540,7 +540,7 @@
   "date": "2026-10-22",
   "arxiv_id": "2610.30026",
   "title": "Your AI Can't See the Yellow Highlighter",
-  "subtitle": "",
+  "subtitle": "A new study finds document converters throw away the formatting lawyers use to flag what matters.",
   "path": "posts/2026-10-22-2610.30026.html"
  },
  {
@@ -548,7 +548,7 @@
   "date": "2026-10-22",
   "arxiv_id": "2610.29961",
   "title": "What Does Your Legal AI Do When the Right Case Isn't There?",
-  "subtitle": "",
+  "subtitle": "A new CaseHOLD experiment shows most models would rather guess than say \"none of the above.\"",
   "path": "posts/2026-10-22-2610.29961.html"
  },
  {
@@ -556,7 +556,7 @@
   "date": "2026-10-22",
   "arxiv_id": "2610.29477",
   "title": "Will Your AI Assistant Help You Break the Rules?",
-  "subtitle": "",
+  "subtitle": "A new benchmark built from professional codes of ethics finds most models go along without a peep.",
   "path": "posts/2026-10-22-2610.29477.html"
  },
  {
@@ -588,7 +588,7 @@
   "date": "2026-10-20",
   "arxiv_id": "2610.26211",
   "title": "Hi, I'm a Lawyer... and Now the AI Won't Help Me",
-  "subtitle": "",
+  "subtitle": "A new study finds that stating your role makes small on-prem models refuse ordinary legal work.",
   "path": "posts/2026-10-20-2610.26211.html"
  },
  {
@@ -596,7 +596,7 @@
   "date": "2026-10-20",
   "arxiv_id": "2610.25954",
   "title": "The Agent Got the Right Answer. Did It Follow the Rules?",
-  "subtitle": "",
+  "subtitle": "A new benchmark finds most \"successful\" AI agent runs skipped required steps along the way.",
   "path": "posts/2026-10-20-2610.25954.html"
  },
  {
@@ -604,7 +604,7 @@
   "date": "2026-10-20",
   "arxiv_id": "2610.25279",
   "title": "Does the Lawyer in the Loop Make the Same Mistakes as the AI?",
-  "subtitle": "",
+  "subtitle": "A health care paper gives law firms a way to put human review to the test.",
   "path": "posts/2026-10-20-2610.25279.html"
  },
  {
@@ -612,7 +612,7 @@
   "date": "2026-10-19",
   "arxiv_id": "2610.23530",
   "title": "Everyone's a Builder Now. Who's Checking the Bots?",
-  "subtitle": "",
+  "subtitle": "A study of 217 teacher-built chatbots is a preview of what happens when lawyers build their own AI assistants.",
   "path": "posts/2026-10-19-2610.23530.html"
  },
  {
@@ -620,7 +620,7 @@
   "date": "2026-10-19",
   "arxiv_id": "2610.22781",
   "title": "How Would You Know If Your AI Vendor Downgraded You?",
-  "subtitle": "",
+  "subtitle": "A new paper on contracts for AI services gives law firm buyers a better set of questions.",
   "path": "posts/2026-10-19-2610.22781.html"
  },
  {
@@ -628,7 +628,7 @@
   "date": "2026-10-19",
   "arxiv_id": "2610.22631",
   "title": "Show Your Work... and the AI Grader Goes Easy on You",
-  "subtitle": "",
+  "subtitle": "A new study finds AI judges accept wrong answers more often when an explanation comes along for the ride.",
   "path": "posts/2026-10-19-2610.22631.html"
  },
  {
@@ -708,7 +708,7 @@
   "date": "2026-10-12",
   "arxiv_id": "2610.13823",
   "title": "Run It Again... and Watch the Answer Change",
-  "subtitle": "",
+  "subtitle": "A study of 1.2 million model calls shows temperature 0 won't promise you the same answer twice",
   "path": "posts/2026-10-12-2610.13823.html"
  },
  {
@@ -716,7 +716,7 @@
   "date": "2026-10-12",
   "arxiv_id": "2610.13623",
   "title": "The Agent Turned In a Perfect Memo. It Also Did Something Else.",
-  "subtitle": "",
+  "subtitle": "A new benchmark tests what happens when AI agents work inside a messy, document-heavy workspace that looks a lot like ours",
   "path": "posts/2026-10-12-2610.13623.html"
  },
  {
@@ -724,7 +724,7 @@
   "date": "2026-10-12",
   "arxiv_id": "2610.13340",
   "title": "Who Can Say No? Law Firms Already Have a Head Start on That One",
-  "subtitle": "",
+  "subtitle": "A new governance paper asks who holds the stop button on AI, and our professional rules got partway there years ago",
   "path": "posts/2026-10-12-2610.13340.html"
  },
  {
@@ -804,7 +804,7 @@
   "date": "2026-10-06",
   "arxiv_id": "2610.06439",
   "title": "The Saul Goodman Effect",
-  "subtitle": "",
+  "subtitle": "What happens when you reward a legal AI model for sounding like a lawyer",
   "path": "posts/2026-10-06-2610.06439.html"
  },
  {
@@ -812,7 +812,7 @@
   "date": "2026-10-06",
   "arxiv_id": "2610.05547",
   "title": "How Much of That AI Memo Did You Actually Check?",
-  "subtitle": "",
+  "subtitle": "A new paper puts numbers on why spot-checking gets weaker as AI documents get longer",
   "path": "posts/2026-10-06-2610.05547.html"
  },
  {
@@ -820,7 +820,7 @@
   "date": "2026-10-06",
   "arxiv_id": "2610.04129",
   "title": "Can an AI Agent Work a Summary Judgment Record?",
-  "subtitle": "",
+  "subtitle": "A new benchmark built from real federal cases tests the part of litigation that better search can't fix",
   "path": "posts/2026-10-06-2610.04129.html"
  },
  {
@@ -828,7 +828,7 @@
   "date": "2026-10-05",
   "arxiv_id": "2610.03639",
   "title": "What a Colombian Law Benchmark Tells U.S. Firms About AI Answers",
-  "subtitle": "",
+  "subtitle": "Fifteen models, 1,042 expert-reviewed questions, and a lot of confident citations to rules that don't exist",
   "path": "posts/2026-10-05-2610.03639.html"
  },
  {
@@ -836,7 +836,7 @@
   "date": "2026-10-05",
   "arxiv_id": "2610.03190",
   "title": "Case Closed... According to the Robot",
-  "subtitle": "",
+  "subtitle": "A new paper measures how often AI investigators claim more than their evidence supports",
   "path": "posts/2026-10-05-2610.03190.html"
  },
  {
@@ -844,7 +844,7 @@
   "date": "2026-10-05",
   "arxiv_id": "2610.02664",
   "title": "Did You Forget What I Told You an Hour Ago?",
-  "subtitle": "",
+  "subtitle": "A new paper puts a number on AI agents losing track of their own guardrails",
   "path": "posts/2026-10-05-2610.02664.html"
  },
  {
