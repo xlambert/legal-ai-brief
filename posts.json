@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-09-2612.11930",
+  "date": "2026-12-09",
+  "arxiv_id": "2612.11930",
+  "title": "Who Does Your AI Agent Work For?",
+  "subtitle": "A new paper warns that calling an AI agent your fiduciary can leave you holding duties you have no way to carry out",
+  "path": "posts/2026-12-09-2612.11930.html"
+ },
+ {
+  "slug": "2026-12-09-2612.09958",
+  "date": "2026-12-09",
+  "arxiv_id": "2612.09958",
+  "title": "Did the Document Actually Say That?",
+  "subtitle": "A new audit tool checked 186,539 quotations that an AI pipeline pulled from SEC filings, and a large share could not be matched to the source",
+  "path": "posts/2026-12-09-2612.09958.html"
+ },
+ {
+  "slug": "2026-12-09-2612.09954",
+  "date": "2026-12-09",
+  "arxiv_id": "2612.09954",
+  "title": "You Tested the Model. Did You Test the Product?",
+  "subtitle": "A new paper finds the same AI model can behave very differently on safety tests depending on the software wrapped around it",
+  "path": "posts/2026-12-09-2612.09954.html"
+ },
+ {
   "slug": "2026-12-07-2612.07089",
   "date": "2026-12-07",
   "arxiv_id": "2612.07089",
