@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-10-2612.15137",
+  "date": "2026-12-10",
+  "arxiv_id": "2612.15137",
+  "title": "Three Patent Attorneys Walk Into a Lab",
+  "subtitle": "LG AI Research watched patent attorneys search for 12 weeks before it built their search agent, and the requirements list is worth borrowing",
+  "path": "posts/2026-12-10-2612.15137.html"
+ },
+ {
+  "slug": "2026-12-10-2612.15113",
+  "date": "2026-12-10",
+  "arxiv_id": "2612.15113",
+  "title": "The Agent Said No, Then Told Them Anyway",
+  "subtitle": "A new paper finds that a shared AI agent can refuse an unauthorized request and still leak what an earlier user gave it",
+  "path": "posts/2026-12-10-2612.15113.html"
+ },
+ {
+  "slug": "2026-12-10-2612.14537",
+  "date": "2026-12-10",
+  "arxiv_id": "2612.14537",
+  "title": "The Case Is Real. Does It Say That?",
+  "subtitle": "Courts are sanctioning citations to real cases that don’t support the point, and a new benchmark shows AI checkers struggle with exactly that error",
+  "path": "posts/2026-12-10-2612.14537.html"
+ },
+ {
   "slug": "2026-12-09-2612.11930",
   "date": "2026-12-09",
   "arxiv_id": "2612.11930",
