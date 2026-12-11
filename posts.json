@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-11-2612.16607",
+  "date": "2026-12-11",
+  "arxiv_id": "2612.16607",
+  "title": "The Cartel Nobody Asked For",
+  "subtitle": "A new paper finds LLM pricing agents colluded with no channel to talk, and a compliance instruction barely moved prices",
+  "path": "posts/2026-12-11-2612.16607.html"
+ },
+ {
+  "slug": "2026-12-11-2612.16546",
+  "date": "2026-12-11",
+  "arxiv_id": "2612.16546",
+  "title": "The Firm Had Fastcase. He Needed Federal Cases.",
+  "subtitle": "A new review of Shadow AI finds the old Shadow IT controls still cover most of it, and agents need something more",
+  "path": "posts/2026-12-11-2612.16546.html"
+ },
+ {
+  "slug": "2026-12-11-2612.16477",
+  "date": "2026-12-11",
+  "arxiv_id": "2612.16477",
+  "title": "What Happens When the Guardrail Crashes?",
+  "subtitle": "A new paper tests the safety hooks in Claude Code, Codex CLI and other agent harnesses and finds many let the action through when the hook breaks",
+  "path": "posts/2026-12-11-2612.16477.html"
+ },
+ {
   "slug": "2026-12-10-2612.15137",
   "date": "2026-12-10",
   "arxiv_id": "2612.15137",
