@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-14-2612.18321",
+  "date": "2026-12-14",
+  "arxiv_id": "2612.18321",
+  "title": "Write the Agent a Contract, Then Hire a Bailiff",
+  "subtitle": "A new paper borrows Hohfeld’s legal vocabulary to bind LLM agents with contracts that a small, verified monitor enforces",
+  "path": "posts/2026-12-14-2612.18321.html"
+ },
+ {
+  "slug": "2026-12-14-2612.18116",
+  "date": "2026-12-14",
+  "arxiv_id": "2612.18116",
+  "title": "Every Number Checked, and the Sentence Still Wrong",
+  "subtitle": "A new protocol verifies whole claims against their sources, and it caught every false sentence that number-checking let through",
+  "path": "posts/2026-12-14-2612.18116.html"
+ },
+ {
+  "slug": "2026-12-14-2612.17521",
+  "date": "2026-12-14",
+  "arxiv_id": "2612.17521",
+  "title": "Can a Language Model Hear the Panel Leaning?",
+  "subtitle": "A new study of 8,581 federal appeals finds that judges’ hostility at oral argument predicts their votes, and a model reading the transcript called 80% of unseen outcomes",
+  "path": "posts/2026-12-14-2612.17521.html"
+ },
+ {
   "slug": "2026-12-11-2612.16607",
   "date": "2026-12-11",
   "arxiv_id": "2612.16607",
