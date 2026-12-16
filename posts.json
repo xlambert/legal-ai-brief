@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-16-2612.21905",
+  "date": "2026-12-16",
+  "arxiv_id": "2612.21905",
+  "title": "The Boss Said Wire It, and the AI Agent Did",
+  "subtitle": "A new study finds that a message claiming authority got an AI agent to finish an unauthorized finance or HR action about two times out of three",
+  "path": "posts/2026-12-16-2612.21905.html"
+ },
+ {
+  "slug": "2026-12-16-2612.21585",
+  "date": "2026-12-16",
+  "arxiv_id": "2612.21585",
+  "title": "The Guardrail That Held Up the Daily Client Report",
+  "subtitle": "Real approval logs show an AI reviewer could clear a third of the human sign-off queue, at the price of waving through about one in eight requests a person had refused",
+  "path": "posts/2026-12-16-2612.21585.html"
+ },
+ {
+  "slug": "2026-12-16-2612.19882",
+  "date": "2026-12-16",
+  "arxiv_id": "2612.19882",
+  "title": "Can You Prove Your AI Agent Followed the Rules?",
+  "subtitle": "A new paper moves an institution’s rules out of the prompt and into code that checks every action before it runs, with a machine-checked proof attached",
+  "path": "posts/2026-12-16-2612.19882.html"
+ },
+ {
   "slug": "2026-12-14-2612.18321",
   "date": "2026-12-14",
   "arxiv_id": "2612.18321",
