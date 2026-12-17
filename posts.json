@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-17-2612.26491",
+  "date": "2026-12-17",
+  "arxiv_id": "2612.26491",
+  "title": "Who Said That? Your Legal Research AI May Not Know",
+  "subtitle": "A count of 2.58 million Indian judgments finds most sentences in a court opinion aren’t the court talking, and a small model sorts them out for under fifty dollars",
+  "path": "posts/2026-12-17-2612.26491.html"
+ },
+ {
+  "slug": "2026-12-17-2612.26127",
+  "date": "2026-12-17",
+  "arxiv_id": "2612.26127",
+  "title": "Who Told the Agent to Do That?",
+  "subtitle": "A new paper finds coding agents carry out planted instructions once the user hands over a whole task, and the fix looks like the callback your accounting team already makes",
+  "path": "posts/2026-12-17-2612.26127.html"
+ },
+ {
+  "slug": "2026-12-17-2612.25213",
+  "date": "2026-12-17",
+  "arxiv_id": "2612.25213",
+  "title": "The AI Forecast Was Worse Than the Market, and People Followed It",
+  "subtitle": "A study of 331 participants finds that adding AI advice to a trading screen made people trade more and forecast worse",
+  "path": "posts/2026-12-17-2612.25213.html"
+ },
+ {
   "slug": "2026-12-16-2612.21905",
   "date": "2026-12-16",
   "arxiv_id": "2612.21905",
