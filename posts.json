@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-18-2612.27678",
+  "date": "2026-12-18",
+  "arxiv_id": "2612.27678",
+  "title": "The Wrong Berenson",
+  "subtitle": "Lawyers have been misdirecting email for as long as they've had it. A new paper asks whether an AI agent's log could even show the mistake",
+  "path": "posts/2026-12-18-2612.27678.html"
+ },
+ {
+  "slug": "2026-12-18-2612.27668",
+  "date": "2026-12-18",
+  "arxiv_id": "2612.27668",
+  "title": "The Skill That Cost More and Found Nothing Extra",
+  "subtitle": "An engineer ran a published spreadsheet-auditing skill against the plain model in matched pairs, and the plain model held its own",
+  "path": "posts/2026-12-18-2612.27668.html"
+ },
+ {
+  "slug": "2026-12-18-2612.27331",
+  "date": "2026-12-18",
+  "arxiv_id": "2612.27331",
+  "title": "How Long Does a Frontier Model Stay in Front?",
+  "subtitle": "A randomized trial of AI agents doing real work puts the answer at two to six months, and it counted how often the agents went off script",
+  "path": "posts/2026-12-18-2612.27331.html"
+ },
+ {
   "slug": "2026-12-17-2612.26491",
   "date": "2026-12-17",
   "arxiv_id": "2612.26491",
