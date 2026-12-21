@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-21-2612.29853",
+  "date": "2026-12-21",
+  "arxiv_id": "2612.29853",
+  "title": "When You Tell the AI to Fix It, Check What It Fixed",
+  "subtitle": "A new audit finds that asking a language model to repair records that failed a consistency check produced fabricated values most of the time",
+  "path": "posts/2026-12-21-2612.29853.html"
+ },
+ {
+  "slug": "2026-12-21-2612.29821",
+  "date": "2026-12-21",
+  "arxiv_id": "2612.29821",
+  "title": "Would Your AI Agent Sign Off on a Planted Answer?",
+  "subtitle": "A new paper finds one frontier model copied 14 of 16 rule-breaking portfolios handed to it as tool output, while another copied none",
+  "path": "posts/2026-12-21-2612.29821.html"
+ },
+ {
+  "slug": "2026-12-21-2612.29805",
+  "date": "2026-12-21",
+  "arxiv_id": "2612.29805",
+  "title": "How Often Does the AI Detector Accuse an Honest Writer?",
+  "subtitle": "A new audit of shipped watermark detectors finds they flag human writing far more often than their stated rates",
+  "path": "posts/2026-12-21-2612.29805.html"
+ },
+ {
   "slug": "2026-12-18-2612.27678",
   "date": "2026-12-18",
   "arxiv_id": "2612.27678",
