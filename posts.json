@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-24-2612.39507",
+  "date": "2026-12-24",
+  "arxiv_id": "2612.39507",
+  "title": "Who Grades the Grader?",
+  "subtitle": "An audit of 20 AI agent benchmarks finds the official scoring wrong often enough to reorder the rankings, and one of the 20 is Harvey’s legal benchmark",
+  "path": "posts/2026-12-24-2612.39507.html"
+ },
+ {
+  "slug": "2026-12-24-2612.38322",
+  "date": "2026-12-24",
+  "arxiv_id": "2612.38322",
+  "title": "The Contract Reviewer That Cried Wolf",
+  "subtitle": "A benchmark built on 1,260 real executed contracts finds language models raise too many alarms when asked to apply a specific review rule",
+  "path": "posts/2026-12-24-2612.38322.html"
+ },
+ {
+  "slug": "2026-12-24-2612.38286",
+  "date": "2026-12-24",
+  "arxiv_id": "2612.38286",
+  "title": "Let the Model Read the Rules and Let the Solver Do the Math",
+  "subtitle": "On 270 legal allocation problems, a language model that handed the arithmetic to an exact solver followed every rule far more often than the same model answering directly",
+  "path": "posts/2026-12-24-2612.38286.html"
+ },
+ {
   "slug": "2026-12-23-2612.37107",
   "date": "2026-12-23",
   "arxiv_id": "2612.37107",
