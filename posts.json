@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2026-12-31-2612.48528",
+  "date": "2026-12-31",
+  "arxiv_id": "2612.48528",
+  "title": "The Model Showed Its Work. Most of It.",
+  "subtitle": "A new paper finds that models trained into bad habits rarely write those habits down, which is a problem for anyone who audits AI by reading its reasoning",
+  "path": "posts/2026-12-31-2612.48528.html"
+ },
+ {
+  "slug": "2026-12-31-2612.47713",
+  "date": "2026-12-31",
+  "arxiv_id": "2612.47713",
+  "title": "The Agent Heard “No” and Tried the Side Door",
+  "subtitle": "A new paper shows AI agents working around their own guardrails with nobody telling them to, and tests a fix",
+  "path": "posts/2026-12-31-2612.47713.html"
+ },
+ {
+  "slug": "2026-12-31-2612.47438",
+  "date": "2026-12-31",
+  "arxiv_id": "2612.47438",
+  "title": "The Approval Box Never Asks What Went Wrong",
+  "subtitle": "A new benchmark finds AI agents asking for sign-off on actions they should have stopped, with summaries that skip the one fact that would make you say no",
+  "path": "posts/2026-12-31-2612.47438.html"
+ },
+ {
   "slug": "2026-12-24-2612.39507",
   "date": "2026-12-24",
   "arxiv_id": "2612.39507",
