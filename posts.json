@@ -1,5 +1,29 @@
 [
  {
+  "slug": "2027-01-01-2612.50941",
+  "date": "2027-01-01",
+  "arxiv_id": "2612.50941",
+  "title": "Who Grades the Grader?",
+  "subtitle": "An audit of 15 AI agent benchmarks finds grading flaws in a large share of their tasks, and shows how hard it is to prove the flaws change the rankings",
+  "path": "posts/2027-01-01-2612.50941.html"
+ },
+ {
+  "slug": "2027-01-01-2612.50865",
+  "date": "2027-01-01",
+  "arxiv_id": "2612.50865",
+  "title": "The Hint That Made the Real Video Look Fake",
+  "subtitle": "A study of 680 people finds that pointing viewers at suspicious spots in a video helps them catch fakes and makes them doubt genuine footage",
+  "path": "posts/2027-01-01-2612.50865.html"
+ },
+ {
+  "slug": "2027-01-01-2612.49801",
+  "date": "2027-01-01",
+  "arxiv_id": "2612.49801",
+  "title": "Eleven Percent Is the Good News",
+  "subtitle": "A new paper trained a model on expert-written professional tasks and raised its pass rate on long legal assignments from 2% to 11%",
+  "path": "posts/2027-01-01-2612.49801.html"
+ },
+ {
   "slug": "2026-12-31-2612.48528",
   "date": "2026-12-31",
   "arxiv_id": "2612.48528",
